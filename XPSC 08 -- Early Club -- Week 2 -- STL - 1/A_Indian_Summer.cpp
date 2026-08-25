@@ -1,0 +1,34 @@
+// https://codeforces.com/problemset/problem/44/A
+#include <bits/stdc++.h>
+using namespace std;
+
+#define nl '\n'
+#define nf cout << '\n'
+#define int long long
+#define cy cout << "YES\n"
+#define cn cout << "NO\n"
+#define all(v) v.begin(), v.end()
+#define rall(v) v.rbegin(), v.rend()
+
+void solve() {
+    int n;
+    cin >> n;
+    cin.ignore();
+    set<string> st;
+    for (int i = 0; i < n; i++) {
+        string s;
+        getline(cin, s);
+        st.insert(s);
+    }
+    cout << st.size() << nl;
+}
+int32_t main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int t = 1;
+    // cin>>t;
+    while (t--) {
+        solve();
+    }
+    return 0;
+}
